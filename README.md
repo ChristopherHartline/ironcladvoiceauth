@@ -1,0 +1,52 @@
+# Multi-Cloud Abstraction Platform
+
+## Vision: Cloud as a Service (CaaS)
+
+A platform that abstracts infrastructure complexity, enabling users to deploy complete capabilities across Azure, GCP, and on-premises Kubernetes without requiring provider-specific knowledge or direct cloud account access.
+
+## Core Concepts
+
+### Two Personas
+
+| Persona | Role | Interaction Level |
+|---------|------|-------------------|
+| **Platform Admin** | Define capabilities from primitives | "A WebApp capability = compute + storage + database + network" |
+| **Consumer/User** | Deploy capabilities | "Deploy a WebApp to Azure West US 2" |
+
+### Architecture Layers
+
+1. **Service Catalog** - Discovery interface for available capabilities
+2. **Capability Definitions** - Admin-composed stacks from primitives
+3. **Primitive Abstraction** - Cloud-agnostic resource schemas
+4. **Provider Translation** - Maps primitives to provider-specific resources
+5. **Terraform Generation** - Outputs auditable .tf files
+6. **Execution Layer** - Runs Terraform with credential delegation
+
+### Target Providers
+
+- **Azure** - Primary cloud target
+- **GCP** - Secondary cloud target
+- **Kubernetes** - On-premises target
+
+### Primitives
+
+The foundational building blocks:
+
+- **Compute** - VMs, containers, serverless functions
+- **Storage** - Block, object, file storage
+- **Database** - Relational, document, key-value stores
+- **Network** - Virtual networks, subnets, firewalls, load balancers
+
+## Design Documents
+
+- [Primitive Schemas](design/schemas/primitives.md) - Generic resource definitions
+- [Capability Model](design/models/capability-composition.md) - How capabilities are composed
+- [Provider Selection](design/models/provider-selection.md) - Logic for choosing target providers
+
+## Key Design Goals
+
+1. **Abstraction** - Users think in capabilities, not cloud resources
+2. **Auditability** - Generated Terraform enables review and compliance
+3. **Portability** - Same capability definition works across providers
+4. **Extensibility** - New providers and primitives can be added
+5. **Security** - Centralized credential management via EntraID
