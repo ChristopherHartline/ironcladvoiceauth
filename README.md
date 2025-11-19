@@ -40,6 +40,7 @@ The foundational building blocks:
 ## Design Documents
 
 - [Primitive Schemas](design/schemas/primitives.md) - Generic resource definitions
+- [Expression Language](design/schemas/expression-language.md) - Dynamic values, conditionals, and functions
 - [Capability Model](design/models/capability-composition.md) - How capabilities are composed
 - [Provider Selection](design/models/provider-selection.md) - Logic for choosing target providers
 
