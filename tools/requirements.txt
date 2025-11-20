@@ -1,0 +1,12 @@
+# Cloud Resource Availability Tools Requirements
+
+# Azure SDK
+azure-identity>=1.15.0
+azure-mgmt-compute>=30.5.0
+azure-mgmt-resource>=23.0.0
+
+# GCP SDK
+google-cloud-compute>=1.15.0
+
+# Common utilities
+requests>=2.31.0

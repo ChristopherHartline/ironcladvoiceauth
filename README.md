@@ -39,10 +39,17 @@ The foundational building blocks:
 
 ## Design Documents
 
+### Core Design
 - [Primitive Schemas](design/schemas/primitives.md) - Generic resource definitions
 - [Expression Language](design/schemas/expression-language.md) - Dynamic values, conditionals, and functions
 - [Capability Model](design/models/capability-composition.md) - How capabilities are composed
 - [Provider Selection](design/models/provider-selection.md) - Logic for choosing target providers
+
+### Resource Planning
+- [Resource Bundles](design/models/resource-bundles.md) - Common workload patterns and recommended configurations
+
+### Tools
+- [Availability Checkers](tools/README.md) - Query Azure and GCP for resource availability
 
 ## Key Design Goals
 
