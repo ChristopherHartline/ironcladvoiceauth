@@ -48,6 +48,9 @@ The foundational building blocks:
 ### Resource Planning
 - [Resource Bundles](design/models/resource-bundles.md) - Common workload patterns and recommended configurations
 
+### Implementation
+- [Terraform Generation Engine](design/models/terraform-generation.md) - How capabilities are translated to Terraform
+
 ### Tools
 - [Availability Checkers](tools/README.md) - Query Azure and GCP for resource availability
 
