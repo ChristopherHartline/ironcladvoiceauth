@@ -51,6 +51,11 @@ The foundational building blocks:
 ### Implementation
 - [Terraform Generation Engine](design/models/terraform-generation.md) - How capabilities are translated to Terraform
 
+### Provider Adapters
+- [Azure Adapter](design/adapters/azure-adapter.md) - Complete mapping of primitives to Azure resources
+- [GCP Adapter](design/adapters/gcp-adapter.md) - Complete mapping of primitives to GCP resources
+- [Kubernetes Adapter](design/adapters/kubernetes-adapter.md) - Complete mapping of primitives to Kubernetes resources
+
 ### Tools
 - [Availability Checkers](tools/README.md) - Query Azure and GCP for resource availability
 
