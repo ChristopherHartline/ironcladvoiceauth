@@ -4,6 +4,15 @@
 
 A platform that abstracts infrastructure complexity, enabling users to deploy complete capabilities across Azure, GCP, and on-premises Kubernetes without requiring provider-specific knowledge or direct cloud account access.
 
+---
+
+## Quick Links
+
+- **[Architecture Overview](ARCHITECTURE.md)** - Complete system architecture with diagrams
+- **[Getting Started](GETTING_STARTED.md)** - Implementation roadmap and development guide
+
+---
+
 ## Core Concepts
 
 ### Two Personas
