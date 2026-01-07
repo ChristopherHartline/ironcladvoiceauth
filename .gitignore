@@ -1,0 +1,32 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (voiceprints are sensitive)
+data/voiceprints/*.db
+data/voiceprints/embeddings/
+
+# Models
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
